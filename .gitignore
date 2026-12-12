@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+outputs/
+S2B_MSIL2A_20250404T100029_N0511_R122_T34UCF_20250404T125144.SAFE
+aoi_cut.ipynb
+.venv/
