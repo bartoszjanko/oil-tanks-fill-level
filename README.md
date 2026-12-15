@@ -3,7 +3,7 @@
 This is a project of a pipeline that detects floating-roof tanks and estimates their fill level based on their shadows. The detection uses a YOLO26n model trained on a dedicated dataset. There are 3 shadow segmentation methods implemented, listed below:
 
 - Wang 2019: T. Wang, Y. Li, S. Yu, Y. Liu, *Estimating the Volume of Oil Tanks Based on High-Resolution Remote Sensing Images*, Remote Sensing 11(7), 793, 2019. [doi:10.3390/rs11070793](https://doi.org/10.3390/rs11070793)
-- Heyer: shadow extraction from K. Heyer, [Oil-Tank-Volume-Estimation](https://github.com/kheyer/Oil-Tank-Volume-Estimation)
+- Heyer: shadow extraction from K. Heyer, [Oil-Tank-Volume-Estimation](https://www.kaggle.com/code/towardsentropy/oil-tank-volume-estimation)
 - YOLO26n-seg: trained on the same dataset, with labelled inner and outer tank shadows.
 
 The fill level is computed from the areas of the two shadows: the inner shadow, cast by the tank wall onto the floating roof, and the outer shadow, cast by the tank onto the ground:
